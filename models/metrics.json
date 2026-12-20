@@ -1,0 +1,42 @@
+{
+  "full": {
+    "best_algorithm": "xgboost",
+    "results": {
+      "random_forest": {
+        "accuracy_5class": 0.737,
+        "macro_f1_5class": 0.475,
+        "attack_detection_accuracy": 0.7476,
+        "attack_precision": 0.9666,
+        "attack_recall": 0.5766
+      },
+      "xgboost": {
+        "accuracy_5class": 0.7801,
+        "macro_f1_5class": 0.5427,
+        "attack_detection_accuracy": 0.793,
+        "attack_precision": 0.9687,
+        "attack_recall": 0.6577
+      }
+    },
+    "report": "              precision    recall  f1-score   support\n\n         DoS       0.96      0.84      0.90      7458\n       Probe       0.83      0.67      0.74      2421\n         R2L       0.98      0.09      0.16      2754\n         U2R       0.75      0.06      0.11       200\n      normal       0.68      0.97      0.80      9711\n\n    accuracy                           0.78     22544\n   macro avg       0.84      0.53      0.54     22544\nweighted avg       0.83      0.78      0.74     22544\n"
+  },
+  "traffic": {
+    "best_algorithm": "xgboost",
+    "results": {
+      "random_forest": {
+        "accuracy_5class": 0.7483,
+        "macro_f1_5class": 0.5151,
+        "attack_detection_accuracy": 0.757,
+        "attack_precision": 0.9673,
+        "attack_recall": 0.5931
+      },
+      "xgboost": {
+        "accuracy_5class": 0.7764,
+        "macro_f1_5class": 0.5339,
+        "attack_detection_accuracy": 0.7895,
+        "attack_precision": 0.9677,
+        "attack_recall": 0.652
+      }
+    },
+    "report": "              precision    recall  f1-score   support\n\n         DoS       0.96      0.84      0.90      7458\n       Probe       0.83      0.66      0.73      2421\n         R2L       0.99      0.07      0.13      2754\n         U2R       0.75      0.06      0.11       200\n      normal       0.68      0.97      0.80      9711\n\n    accuracy                           0.78     22544\n   macro avg       0.84      0.52      0.53     22544\nweighted avg       0.83      0.78      0.74     22544\n"
+  }
+}
